@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gee Donut’s</title>
+<meta name="claude:search" content="Gee Donut’s is a playful retro donut shop in Indonesian. Pick a box of 3, 4 or 6, drag donuts from a glass display into the box, then check out to a vintage cashier receipt. Pink and cream bakery style.">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Gochi+Hand&family=Courier+Prime:wght@400;700&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="awning"></div>
+<main>
+<header><h1>Gee Donut’s</h1><p>SMALL DONUTS. BIG HAPPINESS.</p></header>
+
+<section class="screen on" id="s1"><h2>Pilih ukuran box kamu</h2><div class="sizes" id="sizes"></div></section>
+
+<section class="screen" id="s2">
+<h2>Tarik donat favoritmu ke dalam box</h2>
+<div class="case">
+<div class="nav"><button id="prev" aria-label="Geser kiri">◀</button><span>Tarik gambarnya, atau tekan “Tambah”</span><button id="next" aria-label="Geser kanan">▶</button></div>
+<div class="shelf" id="shelf"></div></div>
+<div class="table">
+<div class="boxwrap"><div class="lid">Gee Donut’s</div><div class="box" id="box"></div></div>
+<div class="register"><b>Keranjang</b><ul id="cart"></ul><div class="lcd" id="total" aria-live="polite">Rp 0</div><div id="count"></div>
+<div class="row"><button class="go" id="pay">Boxed with Love ♥</button><button id="reset">Ulangi</button><button class="change">Ganti Ukuran Box</button></div></div>
+</div>
+</section>
+
+<section class="screen" id="s3">
+<div id="counting"><h2>Kasir sedang menghitung…</h2><div class="register" style="margin:auto"><div class="lcd" id="calc">Rp 0</div><div id="calcName"></div></div></div>
+<div id="done" hidden><div class="form"><input id="nama" placeholder="Nama pemesan" aria-label="Nama pemesan" maxlength="40"><input id="note" placeholder="Catatan (opsional)" aria-label="Catatan" maxlength="100"></div><div class="slotm"></div><div class="paper"><div class="receipt" id="receipt"></div></div>
+<a class="big" id="wa" target="_blank" rel="noopener">Pesan via WhatsApp</a><button class="big" id="dl" style="background:#FF7BAC;color:#4A2C2A">Download Struk</button><div class="row"><button id="back">Ubah isi box</button><button class="change go">Pesan box baru</button></div></div>
+</section>
+</main>
+<div id="ghost" class="d"></div><div id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/motion@11.11.17/dist/motion.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
