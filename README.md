@@ -4,7 +4,7 @@ An interactive web-based ordering experience designed to make product selection 
 
 <p align="center">
   <a href="https://interactive-ordering-system-gee-don.vercel.app/">
-    **🌐 Live Demo**
+    🌐 Live Demo
   </a>
 </p>
 
